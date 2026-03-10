@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>India Energy Atlas</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>⚡ India Energy Atlas</h1>
+
+<p>Explore energy resources across Indian states</p>
+
+<button id="toggleTheme">Toggle Theme</button>
+
+</header>
+
+<section>
+
+<h2>Interactive Energy Map</h2>
+
+<div id="map"></div>
+
+</section>
+
+
+<section class="energy-info">
+
+<h2>Energy Resources</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Solar Energy</h3>
+<p>Electricity produced from sunlight.</p>
+</div>
+
+<div class="card">
+<h3>Wind Energy</h3>
+<p>Energy generated using wind turbines.</p>
+</div>
+
+<div class="card">
+<h3>Hydro Energy</h3>
+<p>Power produced using flowing water.</p>
+</div>
+
+<div class="card">
+<h3>Thermal Energy</h3>
+<p>Energy generated from fossil fuels.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section>
+
+<h2>India Energy Distribution</h2>
+
+<canvas id="energyChart"></canvas>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
